@@ -1,0 +1,163 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+}
+.header-video {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #f3f7fa;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.header-video h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* Header Styles */
+header .logo img {
+    width: 50px; /* Adjust as needed */
+    height: 50px;
+}
+
+header .search-bar input[type="text"] {
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+}
+
+header .search-bar button {
+    padding: 8px 12px;
+    background-color: #555;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+header .settings button {
+    background-color: transparent;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Video Section Styles */
+.video-section {
+    padding: 20px;
+}
+
+/* Club Buttons Styles */
+.club-buttons {
+    padding: 20px;
+    text-align: center;
+}
+
+.club-buttons .button-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.club-buttons button {
+    padding: 10px 15px;
+    background-color: #4CAF50; /* Green */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Programs Section Styles */
+.programs-section {
+    padding: 20px;
+    text-align: center;
+}
+
+.course-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.round-button {
+    border-radius: 50%;
+    width: 100px; /* Adjust as needed */
+    height: 100px; /* Adjust as needed */
+    background-color: #008CBA; /* Blue */
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Innovations Section Styles */
+.innovations-section {
+    padding: 20px;
+    text-align: center;
+}
+
+.innovation-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.innovation-button {
+    padding: 10px 15px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.innovation-1 { background-color: #f44336; } /* Red */
+.innovation-2 { background-color: #e91e63; } /* Pink */
+.innovation-3 { background-color: #9c27b0; } /* Purple */
+.innovation-4 { background-color: #673ab7; } /* Deep Purple */
+
+/* Looking For Section Styles */
+.looking-for-section {
+    padding: 20px;
+}
+
+.looking-for-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.looking-for-section li a {
+    display: block;
+    padding: 8px 12px;
+    text-decoration: none;
+    color: #333;
+}
+
+/* Upcoming Events Section Styles */
+.upcoming-events-section {
+    padding: 20px;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
